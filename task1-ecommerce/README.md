@@ -2,8 +2,7 @@
 HTML, CSS, vanilla JavaScript, Node.js, Express and SQLite. Features: product list, search, filters, sorting, product pages, cart, Cash on Delivery demo checkout, order confirmation, stock updates.
 
 ## Run it (Windows, VS Code terminal), in this order
-1. Install Node.js 22.13 or newer (LTS) from nodejs.org, then reopen VS Code. Check with `node -v`.
-2. Extract the ZIP and open the `ecommerce-store` folder in VS Code.
+1. Install Node.js 22.13 or newer (LTS) from nodejs.org, then reopen VS Code. Check with `node -v`
 3. `npm.cmd install`
 4. Optional: `copy .env.example .env` (to change the port or database file)
 5. `npm.cmd start`, then open http://localhost:3000 (do not double-click the HTML files)
